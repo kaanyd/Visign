@@ -124,3 +124,13 @@ If you wish to train the model with new custom signs or extend the dataset:
 3. **Retrain Model:** Run `python train_model.py` to generate a fresh `model.p` classifier.
 4. **Analyze Dataset:** Run `python count_data.py` to inspect updated class counts.
 
+---
+
+## 🤝 License & Terms of Use
+
+This project is not licensed under any open-source license.
+
+The source code and documentation are provided for **portfolio, evaluation, and review purposes only**. Evaluators may clone and test the application locally for assessment. You may not copy, modify, redistribute, sublicense, or build commercial products from any part of this repository without prior written permission.
+
+All rights reserved.
+
